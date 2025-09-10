@@ -1,0 +1,12 @@
+*.pyc
+__pycache__/
+myenv/
+models/
+*.log
+*.env
+*.sqlite3
+*.db
+*.DS_Store
+.docker-compose.yml
+deploy.sh
+nginx.conf
